@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#B332A4F6">
+
+        <ImageView
+            android:id="@+id/img_header_logo"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_centerInParent="true"
+            android:padding="10dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/img_logo_kuningan_header" />
+
+    </RelativeLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_header_kuningan"
+                    android:contentDescription="Header Kuningan" />
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Selamat Datang di Kuningan"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#205B24" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Kabupaten Kuningan, Jawa Barat"
+                android:textSize="14sp"
+                android:textColor="#757575" />
+
+            <View
+                android:layout_width="40dp"
+                android:layout_height="4dp"
+                android:layout_marginTop="12dp"
+                android:background="#2E7D32" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:lineSpacingExtra="8dp"
+                android:text="Kabupaten Kuningan adalah sebuah wilayah kabupaten yang terletak di ujung timur Provinsi Jawa Barat, Indonesia. Berbatasan langsung dengan Kabupaten Cirebon di utara, Kabupaten Brebes (Jawa Tengah) di timur dan tenggara, Kabupaten Ciamis dan Kabupaten Cilacap (Jawa Tengah) di selatan, dan Kabupaten Majalengka di barat.
+                \n\nKuningan sendiri adalah sebuah kabupaten yang terletak di kaki Gunung Ciremai, gunung tertinggi di Jawa Barat. Dikenal dengan udaranya yang sejuk dan keindahan alamnya, Kuningan menawarkan berbagai destinasi wisata mulai dari air terjun, danau, hingga situs bersejarah perundingan Linggarjati.\n"
+                android:textColor="#424242"
+                android:textSize="16sp" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:layout_height="200dp"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp">
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/img_wisata_kuningan"
+                    android:contentDescription="Header Kuningan" />
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:lineSpacingExtra="8dp"
+                android:text="\nMari jelajahi kekayaan budaya dan pesona alam Kuningan melalui aplikasi ini!"
+                android:textColor="#424242"
+                android:textSize="16sp" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
